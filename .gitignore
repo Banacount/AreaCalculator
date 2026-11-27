@@ -1,0 +1,20 @@
+# Compiled Java class files & packages (in case an IDE compiles outside build/)
+*.class
+*.jar
+*.war
+
+# Ignore Gradle project-specific cache directory
+.gradle/
+
+# Ignore Gradle build output directory
+build/
+
+# Ignore Kotlin plugin data
+.kotlin/
+
+# Local Gradle configuration (if used)
+local.properties
+
+# Editor/Vim files
+work.vim
+*.swp
